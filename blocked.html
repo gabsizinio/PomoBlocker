@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Site Bloqueado — PomoBlocker</title>
+    <link rel="stylesheet" href="blocked.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="container">
+        <div class="card">
+            <div class="icon-shield">🛡️</div>
+            <h1>Site Bloqueado</h1>
+            <p class="subtitle">Você está no <strong>Modo Foco</strong> do PomoBlocker</p>
+
+            <div class="blocked-site" id="blockedSite">
+                <!-- filled by JS -->
+            </div>
+
+            <div class="timer-box">
+                <p class="timer-label">Tempo restante de foco</p>
+                <div class="timer" id="timer">--:--</div>
+            </div>
+
+            <div class="motivation">
+                <p>💪 Mantenha o foco! Você consegue!</p>
+            </div>
+
+            <div class="tomato-row">
+                <span>🍅</span><span>🍅</span><span>🍅</span><span>🍅</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="blocked.js"></script>
+</body>
+
+</html>
