@@ -22,20 +22,6 @@ O método Pomodoro divide o trabalho em ciclos:
 
 Todos os tempos e o número de ciclos são personalizáveis.
 
-## 🚀 Instalação
-
-### Modo desenvolvedor (local)
-
-1. Faça o download ou clone este repositório
-2. Abra `chrome://extensions/` no Google Chrome
-3. Ative o **Modo do desenvolvedor** (toggle no canto superior direito)
-4. Clique em **Carregar sem compactação**
-5. Selecione a pasta do projeto
-
-### Chrome Web Store
-
-*Em breve*
-
 ## 🛠️ Tecnologias
 
 - **Manifest V3** — formato moderno de extensões Chrome
