@@ -7,7 +7,6 @@
     "storage",
     "alarms",
     "declarativeNetRequest",
-    "tabs",
     "notifications"
   ],
   "host_permissions": [
